@@ -1,0 +1,75 @@
+
+AEROGUARD AI - AKASA AIR POLICY REFERENCE
+
+Airline: Akasa Air
+Region: India
+Document type: Airline policy reference
+
+OFFICIAL SOURCES:
+
+1. Terms and Conditions:
+https://www.akasaair.com/quick-links/terms-and-conditions
+
+2. Cancellation and Manage Booking:
+https://www.akasaair.com/manage-booking/cancel-flight
+
+3. Conditions of Carriage:
+Available through Akasa Air's official Terms and Conditions page.
+
+POLICY CATEGORIES:
+
+1. FLIGHT CANCELLED BY AIRLINE
+
+Check:
+- Whether Akasa Air cancelled the flight.
+- When the passenger was informed.
+- Whether an alternate flight was offered.
+- Whether the passenger accepts the alternative.
+- Whether a refund is requested.
+- Whether DGCA compensation rules apply.
+
+2. PASSENGER-INITIATED CANCELLATION
+
+Check:
+- Fare type (Saver, Flexi or special fare).
+- Booking date.
+- Departure date.
+- Time remaining before departure.
+- Applicable cancellation fee.
+- Applicable refund conditions.
+
+Do not assume all fares have the same cancellation fee.
+
+3. FLIGHT RESCHEDULED
+
+Check:
+- Original departure time.
+- New departure time.
+- Whether the airline changed the schedule.
+- Whether the passenger qualifies for a refund or alternative flight.
+- Applicable DGCA requirements.
+
+4. REFUND PROCESS
+
+Check:
+- Original payment method.
+- Booking channel.
+- Applicable refund deadline.
+- Refund amount and deductions.
+- Whether the passenger has selected a refund or credit shell.
+
+5. AGENT DECISION RULES
+
+- Always distinguish airline cancellation from passenger cancellation.
+- Do not confuse cancellation fees with compensation.
+- Apply DGCA passenger rights where applicable.
+- Do not invent refund amounts.
+- Check the latest official airline policy before giving a final decision.
+- Ask for missing booking details.
+- Provide source links with every policy answer.
+- Escalate uncertain cases for human review.
+
+IMPORTANT:
+This document is an initial retrieval reference, not a complete copy of Akasa Air's Conditions of Carriage.
+
+The agent must verify current rules from official sources before calculating eligibility or refund amounts.

@@ -1,0 +1,145 @@
+
+AEROGUARD AI - INDIGO AIRLINE POLICY REFERENCE
+
+Airline: IndiGo
+Region: India
+Document type: Airline policy reference
+
+OFFICIAL SOURCES:
+
+1. IndiGo Website:
+https://www.goindigo.in/
+
+2. Cancellation and Refund Information:
+https://www.goindigo.in/plan-b.html
+
+3. Manage Booking:
+https://www.goindigo.in/booking/manage-booking.html
+
+4. Conditions of Carriage:
+https://www.goindigo.in/information/conditions-of-carriage.html
+
+
+====================================================
+1. FLIGHT CANCELLATION BY INDIGO
+====================================================
+
+When IndiGo cancels a flight, passengers should check
+the airline's applicable cancellation and disruption
+policy.
+
+Possible recovery options may include:
+
+- An alternative flight.
+- Refund of the eligible ticket amount.
+- Rebooking according to applicable airline rules.
+
+The available option depends on the cancellation
+circumstances, ticket conditions and applicable
+government regulations.
+
+====================================================
+2. REFUND POLICY
+====================================================
+
+Passengers may be eligible for a refund when a flight
+is cancelled by the airline.
+
+Refund eligibility and amount depend on:
+
+- Whether the airline or passenger cancelled the flight.
+- Fare conditions.
+- Applicable cancellation rules.
+- Taxes and other refundable charges.
+- Booking channel and payment method.
+
+Passengers should verify the refund amount through
+IndiGo's official website or customer support.
+
+====================================================
+3. PASSENGER CANCELLATION
+====================================================
+
+When a passenger voluntarily cancels a booking:
+
+- Fare conditions determine applicable cancellation
+  charges.
+- Refund eligibility depends on the ticket type.
+- Applicable deductions must be checked before
+  calculating the refund.
+- Passengers should review the official cancellation
+  terms before confirming cancellation.
+
+====================================================
+4. FLIGHT DELAYS
+====================================================
+
+For delayed flights, passengers should check the
+applicable IndiGo disruption policy and government
+passenger-rights requirements.
+
+Possible assistance may depend on:
+
+- Duration of the delay.
+- Reason for the delay.
+- Passenger notification.
+- Applicable regulatory conditions.
+
+====================================================
+5. MISSED CONNECTIONS
+====================================================
+
+When a passenger misses a connecting flight:
+
+- Check whether both flights were booked on the same
+  ticket or separate tickets.
+- Verify whether the connection disruption was caused
+  by the airline.
+- Check the applicable rebooking and refund conditions.
+- Verify passenger eligibility under applicable
+  government regulations.
+
+====================================================
+6. RESCHEDULING
+====================================================
+
+Passengers should verify:
+
+- Whether the schedule change was initiated by IndiGo.
+- Available alternative flights.
+- Applicable refund or rescheduling options.
+- Fare conditions and booking restrictions.
+
+====================================================
+7. MEALS AND PASSENGER ASSISTANCE
+====================================================
+
+Passengers affected by delays or cancellations should
+check the applicable passenger assistance requirements.
+
+Assistance may depend on:
+
+- Delay duration.
+- Cancellation circumstances.
+- Passenger notification.
+- Applicable government regulations.
+
+====================================================
+8. VERIFICATION REQUIREMENTS
+====================================================
+
+This document is a policy reference for AeroGuard AI.
+
+It is not a substitute for current official IndiGo
+conditions or government regulations.
+
+Before making a final recovery recommendation:
+
+1. Verify the latest official IndiGo policy.
+2. Check the passenger's ticket conditions.
+3. Confirm the disruption circumstances.
+4. Verify refund and compensation eligibility.
+5. Do not invent refund amounts or compensation.
+6. Require human approval before booking.
+
+END OF POLICY REFERENCE
